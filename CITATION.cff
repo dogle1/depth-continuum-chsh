@@ -6,10 +6,15 @@ authors:
     given-names: Dustin
     email: dustin@satyalogos.org
     affiliation: Satyalogos Research
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-04-19
 license: MIT
 repository-code: https://github.com/dogle1/depth-continuum-chsh
+doi: 10.5281/zenodo.19650508
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.19650508
+    description: Zenodo concept DOI (all versions)
 abstract: >-
   Supplementary simulation code for "A Depth-Coordinate Proposal for
   Measurement, Entanglement, and Wave-Particle Duality" (Ogle, 2026).

@@ -135,6 +135,9 @@ If you use this code, please cite:
 > Ogle, D. *A Depth-Coordinate Proposal for Measurement, Entanglement,
 > and Wave-Particle Duality.* (Manuscript, 2026).
 > Code: https://github.com/dogle1/depth-continuum-chsh
+> Archived: https://doi.org/10.5281/zenodo.19650508
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19650508.svg)](https://doi.org/10.5281/zenodo.19650508)
 
 ## License
 
