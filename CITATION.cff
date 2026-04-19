@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Depth-Coordinate CHSH Simulation"
+authors:
+  - family-names: Ogle
+    given-names: Dustin
+    email: dustin@satyalogos.org
+    affiliation: Satyalogos Research
+version: 1.0.0
+date-released: 2026-04-19
+license: MIT
+repository-code: https://github.com/dogle1/depth-continuum-chsh
+abstract: >-
+  Supplementary simulation code for "A Depth-Coordinate Proposal for
+  Measurement, Entanglement, and Wave-Particle Duality" (Ogle, 2026).
+  Implements the Satyalogos Transform for a CHSH/Bell test via classical
+  integration over a non-local depth coordinate, producing S ≈ -2.32
+  (violating the classical bound |S| ≤ 2, below Tsirelson bound).
+keywords:
+  - quantum mechanics
+  - Bell inequality
+  - CHSH
+  - depth continuum
+  - Satyalogos
+  - entanglement
